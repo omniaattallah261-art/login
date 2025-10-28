@@ -1,0 +1,94 @@
+@media screen and (min-width:10px) and (max-width:320px) {
+    .home .container {
+        width: 100%;
+      
+    }
+    .home-title h4 a {
+        text-wrap: nowrap;
+        font-size: 15px;
+    }
+    .user-name {
+        width: 80%;
+    }
+    .user-name h2 {
+        font-size: 14px;
+        text-wrap: nowrap;
+    }
+    .home-sec {
+        display: flex;
+        justify-content: space-between;
+    }
+
+     .navbar-toggler  {
+        margin-left: 7rem;
+        border: 1px solid #D2C1B6;
+        color: grey;
+     }
+     .log-out {
+        display: grid;
+        margin-top: 10px;
+       
+     }    
+}
+@media screen and (min-width:321px) and (max-width:670px) {
+       .home .container {
+        width: 80%;
+      
+    }
+    .home-title h4 a {
+        text-wrap: nowrap;
+        font-size: 17px;
+    }
+    .user-name {
+        width: 75%;
+    }
+    .user-name h2 {
+        font-size: 18px;
+    }
+    .home-sec {
+        display: flex;
+        justify-content: space-between;
+    }
+
+     .navbar-toggler  {
+        margin-left: 8rem;
+        border: 1px solid #D2C1B6;
+        color: grey;
+     }
+     .log-out {
+        display: grid;
+        margin-top: 10px;
+       
+     } 
+}
+@media screen and (min-width:671px) and (max-width:920px) {
+       .home .container {
+        width: 75%;
+      
+    }
+    .home-title h4 a {
+        text-wrap: nowrap;
+        font-size: 19px;
+    }
+    .user-name {
+        width: 60%;
+    }
+    .user-name h2 {
+        font-size: 25px;
+    }
+    .home-sec {
+        display: flex;
+        justify-content: space-between;
+    }
+
+     .navbar-toggler  {
+        margin-left: 12rem;
+        border: 1px solid #D2C1B6;
+        color: grey;
+     }
+     .log-out {
+        display: grid;
+        margin-top: 10px;
+       
+     }
+}
